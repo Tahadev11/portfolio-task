@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfolio of Taha Siddique — Frontend Engineer crafting semantic HTML5, modern CSS/TailwindCSS interfaces, and interactive ES6+ web applications."
+  />
+  <title>Taha Siddique — Frontend Engineer &amp; UI Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#hero" aria-label="Taha Siddique Home">
+        <span class="brand-mark" aria-hidden="true">TS</span>
+        <span class="brand-text">Taha Siddique</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-sm btn-primary desktop-cta" href="#contact">Let's Talk</a>
+        <button
+          type="button"
+          class="hamburger-btn"
+          id="hamburger-btn"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="hamburger-line" aria-hidden="true"></span>
+          <span class="hamburger-line" aria-hidden="true"></span>
+          <span class="hamburger-line" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav
+      class="mobile-menu"
+      id="mobile-menu"
+      aria-label="Mobile navigation"
+      hidden
+    >
+      <ul class="mobile-nav-list">
+        <li><a class="mobile-nav-link" href="#about">01. About Me</a></li>
+        <li><a class="mobile-nav-link" href="#skills">02. Skills Grid</a></li>
+        <li><a class="mobile-nav-link" href="#projects">03. Featured Projects</a></li>
+        <li><a class="mobile-nav-link" href="#contact">04. Contact</a></li>
+      </ul>
+      <div class="mobile-menu-footer">
+        <a class="btn btn-primary btn-full mobile-nav-link" href="#contact">Start a Conversation</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main id="main-content">
+    <!-- ==================== HERO ==================== -->
+    <section class="hero section" id="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            Available for frontend &amp; web projects
+          </p>
+          <h1 class="hero-title" id="hero-title">
+            Crafting <span class="text-gradient">responsive</span>, accessible web experiences.
+          </h1>
+          <p class="hero-subtitle">
+            I'm <strong>Taha Siddique</strong>, a web developer focused on semantic HTML5,
+            modern CSS &amp; TailwindCSS layouts, and clean ES6+ JavaScript interactions
+            that load fast on every screen.
+          </p>
+          <div class="hero-cta-group">
+            <a class="btn btn-primary" href="#projects">
+              Explore Projects
+              <svg class="icon-sm" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd" />
+              </svg>
+            </a>
+            <a class="btn btn-secondary" href="#about">About Me</a>
+          </div>
+          <dl class="hero-metrics" aria-label="Core engineering highlights">
+            <div class="metric-item">
+              <dt>Architecture</dt>
+              <dd>Semantic HTML5</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Styling</dt>
+              <dd>CSS3 &amp; Tailwind</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Interactivity</dt>
+              <dd>Vanilla ES6+</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="hero-visual" aria-label="Developer profile summary card">
+          <div class="code-card">
+            <div class="code-card-header">
+              <span class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </span>
+              <span class="code-filename">portfolio.config.js</span>
+            </div>
+            <pre class="code-block"><code><span class="tok-kw">export const</span> <span class="tok-var">developer</span> <span class="tok-op">=</span> {
+  <span class="tok-key">name</span>: <span class="tok-str">"Taha Siddique"</span>,
+  <span class="tok-key">role</span>: <span class="tok-str">"Frontend Engineer"</span>,
+  <span class="tok-key">focus</span>: [
+    <span class="tok-str">"Semantic HTML5"</span>,
+    <span class="tok-str">"Responsive CSS3 / Tailwind"</span>,
+    <span class="tok-str">"Accessible ES6+ UI"</span>
+  ],
+  <span class="tok-key">deployTargets</span>: [<span class="tok-str">"Vercel"</span>, <span class="tok-str">"GitHub Pages"</span>]
+};</code></pre>
+            <div class="code-card-footer">
+              <span class="badge badge-accent">Lighthouse 100 Ready</span>
+              <span class="badge">Zero Build Bloat</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ME ==================== -->
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-index">01 / About Me</p>
+          <h2 class="section-title" id="about-title">Engineering clarity from markup to motion</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative">
+            <p>
+              Great web products start with meaningful structure. I write semantic HTML5 so
+              assistive technologies, search engines, and browsers understand content hierarchy
+              before a single stylesheet loads.
+            </p>
+            <p>
+              From fluid CSS Grid and Flexbox systems to Tailwind-inspired utility workflows,
+              I obsess over responsive breakpoints, keyboard navigation, and crisp typography
+              that feel effortless on mobile phones, tablets, and widescreen monitors alike.
+            </p>
+            <div class="about-highlights">
+              <div class="highlight-card">
+                <h3>Accessible by Default</h3>
+                <p>WCAG-conscious landmarks, focus traps for modals, and reduced-motion support.</p>
+              </div>
+              <div class="highlight-card">
+                <h3>Performance First</h3>
+                <p>Lean assets, modern CSS layout engines, and progressive ES6+ enhancement.</p>
+              </div>
+            </div>
+          </div>
+
+          <aside class="about-details" aria-label="Quick profile facts">
+            <h3 class="details-heading">Profile Snapshot</h3>
+            <ul class="details-list">
+              <li>
+                <span class="detail-label">Developer</span>
+                <span class="detail-value">Taha Siddique</span>
+              </li>
+              <li>
+                <span class="detail-label">Specialty</span>
+                <span class="detail-value">UI Engineering &amp; Responsive Web</span>
+              </li>
+              <li>
+                <span class="detail-label">Core Stack</span>
+                <span class="detail-value">HTML5, CSS3, TailwindCSS, ES6+</span>
+              </li>
+              <li>
+                <span class="detail-label">Deployment</span>
+                <span class="detail-value">Vercel &amp; GitHub Pages</span>
+              </li>
+              <li>
+                <span class="detail-label">Availability</span>
+                <span class="detail-value text-accent">Open to Opportunities</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS GRID ==================== -->
+    <section class="skills section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-index">02 / Skills Grid</p>
+          <h2 class="section-title" id="skills-title">Technical toolkit &amp; capabilities</h2>
+          <p class="section-subtitle">
+            A balanced stack covering semantic structure, responsive styling, interactive logic, and modern deployment pipelines.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 9l-4 3 4 3m8-6l4 3-4 3m-5 4l2-14" />
+              </svg>
+            </div>
+            <h3>Semantic HTML5</h3>
+            <p>Accessible document outlines using landmarks, ARIA attributes, native forms, and SEO metadata.</p>
+            <ul class="tag-list">
+              <li>Landmarks</li>
+              <li>ARIA Roles</li>
+              <li>Forms &amp; A11y</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h10M4 18h16" />
+              </svg>
+            </div>
+            <h3>CSS3 &amp; TailwindCSS</h3>
+            <p>Responsive media queries, CSS Grid, Flexbox, custom properties, and scalable utility design systems.</p>
+            <ul class="tag-list">
+              <li>CSS Grid</li>
+              <li>TailwindCSS</li>
+              <li>Media Queries</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+            </div>
+            <h3>JavaScript (ES6+)</h3>
+            <p>Modular DOM manipulation, accessible dialogs, intersection observers, and client-side state patterns.</p>
+            <ul class="tag-list">
+              <li>ES6 Modules</li>
+              <li>DOM &amp; Events</li>
+              <li>Async Fetch</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="3" y="4" width="18" height="12" rx="2" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 20h8M12 16v4" />
+              </svg>
+            </div>
+            <h3>Responsive UI Design</h3>
+            <p>Mobile-first fluid layouts using clamp typography, touch-friendly targets, and dark-mode contrast.</p>
+            <ul class="tag-list">
+              <li>Mobile-First</li>
+              <li>Fluid Type</li>
+              <li>Design Tokens</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" />
+              </svg>
+            </div>
+            <h3>Cloud Deployment</h3>
+            <p>Automated CI/CD publishing with clean caching headers via Vercel and GitHub Pages workflows.</p>
+            <ul class="tag-list">
+              <li>Vercel</li>
+              <li>GitHub Pages</li>
+              <li>GitHub Actions</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+            </div>
+            <h3>Quality &amp; Performance</h3>
+            <p>Cross-browser verification, semantic linting, keyboard testing, and Lighthouse optimization.</p>
+            <ul class="tag-list">
+              <li>Git Workflows</li>
+              <li>DevTools</li>
+              <li>Web Vitals</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FEATURED PROJECTS ==================== -->
+    <section class="projects section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-index">03 / Featured Projects</p>
+          <h2 class="section-title" id="projects-title">Selected work &amp; interactive builds</h2>
+          <p class="section-subtitle">
+            Click any project below to inspect architecture details, key challenges, and stack highlights in an interactive modal.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card" data-project-id="pulseboard">
+            <div class="project-preview preview-pulseboard" aria-hidden="true">
+              <div class="preview-ui">
+                <span class="preview-pill">Analytics SaaS</span>
+                <div class="preview-bars">
+                  <span></span><span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-category">Web Application</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3 class="project-title">PulseBoard Telemetry UI</h3>
+              <p class="project-desc">
+                Responsive operations dashboard featuring real-time filterable metrics, keyboard-accessible tabs, and adaptive CSS Grid panels.
+              </p>
+              <ul class="tag-list">
+                <li>HTML5</li>
+                <li>TailwindCSS</li>
+                <li>ES6+</li>
+              </ul>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn btn-sm btn-secondary open-modal-btn"
+                  data-project="pulseboard"
+                >
+                  View Case Study
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-project-id="forma-kit">
+            <div class="project-preview preview-forma" aria-hidden="true">
+              <div class="preview-ui">
+                <span class="preview-pill">Design System</span>
+                <div class="preview-swatches">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-category">UI Component Library</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3 class="project-title">Forma Design Tokens &amp; Kit</h3>
+              <p class="project-desc">
+                Zero-dependency UI component primitives built with CSS custom properties, fluid spacing scales, and accessible modal patterns.
+              </p>
+              <ul class="tag-list">
+                <li>CSS3 Variables</li>
+                <li>ARIA</li>
+                <li>Responsive Grid</li>
+              </ul>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn btn-sm btn-secondary open-modal-btn"
+                  data-project="forma-kit"
+                >
+                  View Case Study
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-project-id="snaproute">
+            <div class="project-preview preview-snaproute" aria-hidden="true">
+              <div class="preview-ui">
+                <span class="preview-pill">Developer Tool</span>
+                <div class="preview-lines">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-category">Productivity Tool</span>
+                <span class="project-year">2025</span>
+              </div>
+              <h3 class="project-title">SnapRoute Markdown Studio</h3>
+              <p class="project-desc">
+                Split-pane browser Markdown editor with instant live preview, local storage persistence, and mobile drawer navigation.
+              </p>
+              <ul class="tag-list">
+                <li>JavaScript ES6+</li>
+                <li>LocalStorage</li>
+                <li>Flexbox</li>
+              </ul>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn btn-sm btn-secondary open-modal-btn"
+                  data-project="snaproute"
+                >
+                  View Case Study
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-project-id="cloudlaunch">
+            <div class="project-preview preview-cloudlaunch" aria-hidden="true">
+              <div class="preview-ui">
+                <span class="preview-pill">Landing Experience</span>
+                <div class="preview-circle"></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-category">Marketing Site</span>
+                <span class="project-year">2025</span>
+              </div>
+              <h3 class="project-title">CloudLaunch Edge Platform</h3>
+              <p class="project-desc">
+                High-converting responsive product landing page with interactive pricing comparisons and automated Vercel preview deployments.
+              </p>
+              <ul class="tag-list">
+                <li>Semantic HTML5</li>
+                <li>Media Queries</li>
+                <li>Vercel</li>
+              </ul>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn btn-sm btn-secondary open-modal-btn"
+                  data-project="cloudlaunch"
+                >
+                  View Case Study
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-index">04 / Contact</p>
+          <h2 class="section-title" id="contact-title">Let's build something together</h2>
+          <p class="section-subtitle">
+            Have a project in mind, a role to discuss, or feedback on my work? Send a message below or reach out directly.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <aside class="contact-info" aria-label="Direct contact channels">
+            <div class="contact-card">
+              <h3>Direct Channels</h3>
+              <p>I respond promptly to project inquiries, collaboration ideas, and frontend engineering opportunities.</p>
+              <ul class="contact-links">
+                <li>
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:tahasiddiqui03150319640@gmail.com">tahasiddiqui03150319640@gmail.com</a>
+                </li>
+                <li>
+                  <span class="contact-label">GitHub</span>
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer">github.com/taha-siddique</a>
+                </li>
+                <li>
+                  <span class="contact-label">Deployment</span>
+                  <span>Ready for Vercel &amp; GitHub Pages</span>
+                </li>
+              </ul>
+            </div>
+          </aside>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Your Name</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  placeholder="Alex Rivera"
+                  autocomplete="name"
+                  required
+                />
+                <span class="field-error" id="error-name" role="alert"></span>
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Email Address</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  placeholder="alex@example.com"
+                  autocomplete="email"
+                  required
+                />
+                <span class="field-error" id="error-email" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-subject">Subject</label>
+              <input
+                type="text"
+                id="contact-subject"
+                name="subject"
+                placeholder="Frontend collaboration or project inquiry"
+                required
+              />
+              <span class="field-error" id="error-subject" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="5"
+                placeholder="Tell me about your timeline, goals, and stack..."
+                required
+              ></textarea>
+              <span class="field-error" id="error-message" role="alert"></span>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <span id="current-year">2026</span> Taha Siddique. Built with semantic HTML5, modern CSS3, and ES6+.
+      </p>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#hero">Top</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- ==================== PROJECT MODAL POPUP ==================== -->
+  <div
+    class="modal-backdrop"
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    aria-describedby="modal-summary"
+    hidden
+  >
+    <div class="modal-dialog" role="document">
+      <header class="modal-header">
+        <div>
+          <span class="modal-category" id="modal-category">Category</span>
+          <h2 class="modal-title" id="modal-title">Project Title</h2>
+        </div>
+        <button
+          type="button"
+          class="modal-close-btn"
+          id="modal-close-btn"
+          aria-label="Close project details modal"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </header>
+
+      <div class="modal-body">
+        <p class="modal-summary" id="modal-summary"></p>
+
+        <div class="modal-details-grid">
+          <section class="modal-detail-box">
+            <h3>Challenge</h3>
+            <p id="modal-challenge"></p>
+          </section>
+          <section class="modal-detail-box">
+            <h3>Solution</h3>
+            <p id="modal-solution"></p>
+          </section>
+        </div>
+
+        <div class="modal-stack-section">
+          <h3>Technologies Used</h3>
+          <ul class="tag-list" id="modal-tags"></ul>
+        </div>
+
+        <div class="modal-highlights-section">
+          <h3>Key Outcomes</h3>
+          <ul class="modal-highlights" id="modal-highlights"></ul>
+        </div>
+      </div>
+
+      <footer class="modal-footer">
+        <a
+          class="btn btn-primary"
+          id="modal-live-link"
+          href="#projects"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Live Preview
+        </a>
+        <a
+          class="btn btn-secondary"
+          id="modal-repo-link"
+          href="https://github.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Source Code
+        </a>
+      </footer>
+    </div>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
