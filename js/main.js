@@ -23,8 +23,8 @@ const PROJECT_CATALOG = new Map([
         'Full keyboard support with ARIA tablist/tabpanel semantics',
         'Sub-50ms client-side filtering without external framework overhead'
       ],
-      liveUrl: 'https://github.com/taha-siddique',
-      repoUrl: 'https://github.com/taha-siddique'
+      liveUrl: 'https://github.com/Tahadev11',
+      repoUrl: 'https://github.com/Tahadev11'
     }
   ],
   [
@@ -44,8 +44,8 @@ const PROJECT_CATALOG = new Map([
         'Automatic reduced-motion support via prefers-reduced-motion',
         'Drop-in modal & drawer primitives under 4 KB gzipped'
       ],
-      liveUrl: 'https://github.com/taha-siddique',
-      repoUrl: 'https://github.com/taha-siddique'
+      liveUrl: 'https://github.com/Tahadev11',
+      repoUrl: 'https://github.com/Tahadev11'
     }
   ],
   [
@@ -65,8 +65,8 @@ const PROJECT_CATALOG = new Map([
         'Responsive pane toggle tailored for touch devices',
         'Clean semantic document export ready for static publishing'
       ],
-      liveUrl: 'https://github.com/taha-siddique',
-      repoUrl: 'https://github.com/taha-siddique'
+      liveUrl: 'https://github.com/Tahadev11',
+      repoUrl: 'https://github.com/Tahadev11'
     }
   ],
   [
@@ -86,8 +86,8 @@ const PROJECT_CATALOG = new Map([
         'Automated CI/CD deployment pipeline on push to main',
         'Accessible skip links, landmarks, and keyboard focus styling'
       ],
-      liveUrl: 'https://github.com/taha-siddique',
-      repoUrl: 'https://github.com/taha-siddique'
+      liveUrl: 'https://github.com/Tahadev11',
+      repoUrl: 'https://github.com/Tahadev11'
     }
   ]
 ]);
